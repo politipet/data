@@ -2,7 +2,7 @@
     232	Éducation et culture
     280	Affaires économiques
     188	Affaires étrangères
-    440	Affaires sociales
+    442	Affaires sociales
     403	Finances
-    760	Lois et administration
+    768	Lois et administration
     195	Développement durable
