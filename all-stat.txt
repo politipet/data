@@ -1,8 +1,8 @@
      34	Défense nationale
     238	Éducation et culture
-    286	Affaires économiques
+    287	Affaires économiques
     190	Affaires étrangères
-    445	Affaires sociales
-    408	Finances
-    793	Lois et administration
+    450	Affaires sociales
+    409	Finances
+    796	Lois et administration
     196	Développement durable
