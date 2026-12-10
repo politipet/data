@@ -1,13 +1,13 @@
 id	comm	diff	score	theme
-i-7121	c-8	17725	141165	Abolition de la chasse à courre
-i-8113	c-2	9223	34784	Sauvons le CNRS et la recherche publique
-i-8252	c-6	2609	2609
-i-8166	c-5	1675	2975
-i-5851	c-2	1205	97025	Pour le retrait de CNews de la TNT
-i-7004	c-3	919	4149
-i-4089	c-4	916	5815	Contre la proposition de directive européenne Omnibus
+i-7121	c-8	17629	141186	Abolition de la chasse à courre
+i-8113	c-2	9214	34795	Sauvons le CNRS et la recherche publique
+i-8252	c-6	2610	2610
+i-8166	c-5	1605	2975
+i-5851	c-2	1182	97025	Pour le retrait de CNews de la TNT
+i-7004	c-3	928	4160
 i-8332	c-7	902	902
-i-7994	c-2	824	8393
-i-7312	c-5	746	2188
+i-4089	c-4	896	5816	Contre la proposition de directive européenne Omnibus
+i-7994	c-2	814	8396
+i-7312	c-5	750	2192
 
-votes en 10 j :		56286
+votes en 10 j :		55961
