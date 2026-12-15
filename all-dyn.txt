@@ -1,13 +1,13 @@
 id	comm	diff	score	theme
-i-7121	c-8	13994	143008	Abolition de la chasse à courre
-i-8113	c-2	4993	36174	Sauvons le CNRS et la recherche publique
-i-8252	c-6	2735	2736	Faire baisser la facture d’électricité de 25 %
-i-7004	c-3	1283	4842	État d’urgence agricole : SAUVONS NOTRE AGRICULTURE !
-i-8416	c-3	772	781
-i-5851	c-2	633	97259	Pour le retrait de CNews de la TNT
-i-5725	c-5	615	22465	Abrogation obligations vaccinales pédiatriques
-i-7994	c-2	537	8622
-i-8105	c-2	501	501
-i-3070	c-8	472	88642	Abrogation contrôle technique moto
+i-7121	c-8	13663	143025	Abolition de la chasse à courre
+i-8113	c-2	4951	36210	Sauvons le CNRS et la recherche publique
+i-8252	c-6	2736	2737	Faire baisser la facture d’électricité de 25 %
+i-7004	c-3	1288	4852	État d’urgence agricole : SAUVONS NOTRE AGRICULTURE !
+i-8416	c-3	773	785
+i-5851	c-2	623	97263	Pour le retrait de CNews de la TNT
+i-5725	c-5	600	22468	Abrogation obligations vaccinales pédiatriques
+i-7994	c-2	534	8628
+i-8105	c-2	509	509
+i-3070	c-8	458	88642	Abrogation contrôle technique moto
 
-votes en 10 j :		42019
+votes en 10 j :		41319
