@@ -67,7 +67,7 @@ senat: VOTE=https://petitions.senat.fr
 cese senat:
 	OUTPUT=all-$@.txt VOTE=$(VOTE) make -f fetch.mk || true
 
-fetch: cese senat
+fetch: senat
 
 composed = $(shell cat compose.txt | sed 's/ =.*//')
 composed: $(composed:%=%.compose)
