@@ -1,13 +1,13 @@
 id	comm	diff	score	theme
-i-8113	c-2	4495	39826	Sauvons le CNRS et la recherche publique
-i-8467	c-2	2923	2923
-i-7121	c-8	2871	144520	Abolition de la chasse à courre
-i-7249	c-6	1390	7134
+i-8113	c-2	4503	39838	Sauvons le CNRS et la recherche publique
+i-8467	c-2	2928	2928
+i-7121	c-8	2862	144523	Abolition de la chasse à courre
+i-7249	c-6	1400	7144
 i-8185	c-7	1343	1343
 i-8459	c-5	914	952
-i-7004	c-3	904	5188	État d’urgence agricole : SAUVONS NOTRE AGRICULTURE !
-i-5725	c-5	644	22880	Abrogation obligations vaccinales pédiatriques
-i-8221	c-5	631	1192
-i-8416	c-3	549	1104
+i-7004	c-3	905	5189	État d’urgence agricole : SAUVONS NOTRE AGRICULTURE !
+i-5725	c-5	645	22882	Abrogation obligations vaccinales pédiatriques
+i-8221	c-5	631	1193
+i-8416	c-3	547	1104
 
 votes en 10 j :		30012
