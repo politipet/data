@@ -1,13 +1,13 @@
 id	comm	diff	score	theme
-i-8113	c-2	4358	40406	Sauvons le CNRS et la recherche publique
-i-8467	c-2	3626	3637
-i-7121	c-8	1899	144860	Abolition de la chasse à courre
+i-8113	c-2	4356	40406	Sauvons le CNRS et la recherche publique
+i-8467	c-2	3633	3644
+i-7121	c-8	1904	144865	Abolition de la chasse à courre
 i-7249	c-6	1503	7451
-i-8185	c-7	1228	1382
+i-8185	c-7	1227	1382
 i-8459	c-5	903	958
 i-8221	c-5	689	1267
 i-8494	c-5	685	691
 i-8458	c-3	558	560
 i-8593	c-5	533	533
 
-votes en 10 j :		28785
+votes en 10 j :		28786
