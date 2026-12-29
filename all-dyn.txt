@@ -1,13 +1,13 @@
 id	comm	diff	score	theme
-i-8467	c-2	3515	4771
-i-7121	c-8	2801	146627	Abolition de la chasse à courre
-i-8113	c-2	1610	40634	Sauvons le CNRS et la recherche publique
-i-7249	c-6	1426	7547
-i-8494	c-5	631	742
-i-8593	c-5	575	575
-i-7231	c-7	358	173331	Stop à la police qui mutile les jeunes
-i-5725	c-5	346	23073	Abrogation obligations vaccinales pédiatriques
-i-3070	c-8	321	89053	Abrogation contrôle technique moto
-i-5851	c-2	319	97741	Pour le retrait de CNews de la TNT
+i-8467	c-2	3442	4782
+i-7121	c-8	2805	146651	Abolition de la chasse à courre
+i-8113	c-2	1578	40642	Sauvons le CNRS et la recherche publique
+i-7249	c-6	1425	7550
+i-8494	c-5	632	743
+i-8593	c-5	576	576
+i-7231	c-7	357	173331	Stop à la police qui mutile les jeunes
+i-5725	c-5	339	23076	Abrogation obligations vaccinales pédiatriques
+i-3070	c-8	322	89054	Abrogation contrôle technique moto
+i-5851	c-2	318	97742	Pour le retrait de CNews de la TNT
 
-votes en 10 j :		20674
+votes en 10 j :		20497
