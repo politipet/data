@@ -1,13 +1,13 @@
 id	comm	diff	score	theme
-i-8467	c-2	3638	4732
-i-7121	c-8	2804	146595	Abolition de la chasse à courre
+i-8467	c-2	3634	4733
+i-7121	c-8	2806	146597	Abolition de la chasse à courre
 i-8113	c-2	1697	40631	Sauvons le CNRS et la recherche publique
 i-7249	c-6	1429	7543
-i-8494	c-5	630	739
+i-8494	c-5	629	739
 i-8593	c-5	575	575
-i-8185	c-7	370	1389
+i-8185	c-7	369	1389
 i-7231	c-7	361	173331	Stop à la police qui mutile les jeunes
-i-5725	c-5	358	23066	Abrogation obligations vaccinales pédiatriques
+i-5725	c-5	359	23067	Abrogation obligations vaccinales pédiatriques
 i-8221	c-5	336	1296
 
-votes en 10 j :		21130
+votes en 10 j :		21121
