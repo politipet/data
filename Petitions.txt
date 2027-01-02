@@ -51,6 +51,7 @@ i-5090	Référendum sortie éventuelle de la France de l'UE
 i-5174	Facturation électronique obligatoire, c'est non !
 i-5266	Loi d'urgence usurpation d'identité
 i-4282	Journée nationale contre la non-représentation d’enfant
+i-4825	STOP aux méga-constellations de satellites !
 i-4829	La France tire sur ses loups… et sur la nature !
 i-5546	Pour la gratuité de la justice, non au timbre fiscal !
 i-5695	Non à la prop. de loi «1er mai» au rabais
@@ -87,3 +88,4 @@ i-6921	Revalorisation des ATSEM en catégorie B
 i-8252	Faire baisser la facture d’électricité de 25 %
 i-7004	État d’urgence agricole : SAUVONS NOTRE AGRICULTURE !
 i-8332	Racisme, antisémitisme, négationnisme = inéligibilité
+i-8467	Notre-Dame Paris : retour des vitraux de Viollet-le-Duc
