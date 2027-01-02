@@ -1,13 +1,13 @@
 id	comm	diff	score	theme
-i-4825	c-8	3395	3576
-i-7121	c-8	2421	147103	Abolition de la chasse à courre
-i-8467	c-2	1714	4912
-i-8113	c-2	643	40811	Sauvons le CNRS et la recherche publique
+i-4825	c-8	3400	3581
+i-7121	c-8	2417	147104	Abolition de la chasse à courre
+i-8467	c-2	1705	4912
+i-8113	c-2	636	40812	Sauvons le CNRS et la recherche publique
 i-7231	c-7	310	173375	Stop à la police qui mutile les jeunes
-i-7249	c-6	280	7584
-i-5851	c-2	259	97808	Pour le retrait de CNews de la TNT
-i-5725	c-5	242	23163	Abrogation obligations vaccinales pédiatriques
-i-8593	c-5	228	593
-i-8494	c-5	217	803
+i-7249	c-6	273	7585
+i-5851	c-2	258	97808	Pour le retrait de CNews de la TNT
+i-5725	c-5	239	23163	Abrogation obligations vaccinales pédiatriques
+i-8593	c-5	222	594
+i-8494	c-5	214	803
 
-votes en 10 j :		15817
+votes en 10 j :		15749
